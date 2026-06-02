@@ -1,0 +1,61 @@
+{
+  "seed": 13,
+  "train_returns": [
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -329.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0
+  ],
+  "eval_returns": [
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0
+  ],
+  "eval_steps": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "summary": {
+    "parameters": 4868
+  },
+  "parameter_count": 4868,
+  "mutation_totals": {
+    "pruned_edges": 0,
+    "created_nodes": 0,
+    "added_edges": 0
+  },
+  "size_metrics": null,
+  "final_eval_return": -500.0,
+  "artifact_dir": "outputs/acrobot_compare/mlp_large/seed_13",
+  "representative_eval_image": "outputs/acrobot_compare/mlp_large/seed_13/eval_episode_030.png",
+  "representative_graph_image": null
+}

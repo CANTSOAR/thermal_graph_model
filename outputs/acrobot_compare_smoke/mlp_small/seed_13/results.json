@@ -1,0 +1,32 @@
+{
+  "seed": 13,
+  "train_returns": [
+    -500.0,
+    -500.0,
+    -500.0,
+    -484.0,
+    -500.0,
+    -368.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0
+  ],
+  "eval_returns": [
+    -500.0,
+    -500.0,
+    -500.0
+  ],
+  "eval_steps": [
+    0,
+    5,
+    10
+  ],
+  "summary": {
+    "parameters": 356
+  },
+  "final_eval_return": -500.0,
+  "artifact_dir": "outputs/acrobot_compare_smoke/mlp_small/seed_13",
+  "representative_eval_image": "outputs/acrobot_compare_smoke/mlp_small/seed_13/eval_episode_010.png",
+  "representative_graph_image": null
+}

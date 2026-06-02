@@ -1,0 +1,79 @@
+{
+  "seed": 23,
+  "train_returns": [
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0
+  ],
+  "eval_returns": [
+    -500.0,
+    -500.0,
+    -500.0,
+    -500.0
+  ],
+  "eval_steps": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "summary": {
+    "policy_graph": {
+      "nodes": 9,
+      "hidden_nodes": 0,
+      "edges": 6,
+      "avg_temp": 0.1723107700226726
+    },
+    "value_graph": {
+      "nodes": 7,
+      "hidden_nodes": 0,
+      "edges": 6,
+      "avg_temp": 0.1697343203346914
+    }
+  },
+  "parameter_count": 24,
+  "mutation_totals": {
+    "pruned_edges": 0,
+    "created_nodes": 0,
+    "added_edges": 0
+  },
+  "size_metrics": {
+    "policy_hidden_nodes": 0,
+    "policy_edges": 6,
+    "value_hidden_nodes": 0,
+    "value_edges": 6,
+    "total_hidden_nodes": 0,
+    "total_edges": 12
+  },
+  "final_eval_return": -500.0,
+  "artifact_dir": "outputs/acrobot_compare/tdgn_fixed/seed_23",
+  "representative_eval_image": "outputs/acrobot_compare/tdgn_fixed/seed_23/eval_episode_030.png",
+  "representative_graph_image": null
+}
